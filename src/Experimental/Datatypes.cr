@@ -27,6 +27,10 @@ class Datatypes
   dkeyword self.mais(third_noun), ["mais c'est", second_noun]
   
   ## List types
+  ### Numeriques
+  dkeyword self.nombres(*kwargs), kwargs
+  
+  ### Risutomitsu
   dkeyword self.ristom(*kwargs), kwargs
 
   ## Verify Ristoms
