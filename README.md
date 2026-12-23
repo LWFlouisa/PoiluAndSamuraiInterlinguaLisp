@@ -1,6 +1,11 @@
 # Pasi
 Poilu And Samurai Interlingua Lisp
 
+## Historical Documentation
+For historical documentation on the project's evolution:
+
+[Lhacurimosa And Bequest De Cendres](https://github.com/LWFlouisa/ProjectPasi)
+
 ## Tour Guide And Agentic System
 [Frenayne Aduce Secoba](https://github.com/LWFlouisa/FrenayneAduceSecoba)
 
